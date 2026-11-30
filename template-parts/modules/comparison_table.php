@@ -4,8 +4,8 @@
  *
  * Rows down the side, up to 4 columns across (e.g. membership types).
  * Table type "Ticks": each cell is Included, Extra cost or Not included.
- * Table type "Text": each cell holds its own text (links, bold, italics and
- * line breaks allowed), e.g. worked examples or a cost worksheet.
+ * Table type "Text": each cell is a basic WYSIWYG (links, bold, italics,
+ * lists, paragraphs), e.g. worked examples or a cost worksheet.
  * A real <table> so screen readers announce row and column. Scrolls sideways
  * on small screens.
  *
@@ -32,19 +32,6 @@ $title        = get_sub_field( 'section_title' );
 $labels       = [
 	'included' => __( 'Included', 'ttng-main-site-theme' ),
 	'extra'    => __( 'Extra cost', 'ttng-main-site-theme' ),
-];
-$allowed_html = [
-	'a'      => [
-		'href'   => true,
-		'target' => true,
-		'rel'    => true,
-		'title'  => true,
-	],
-	'strong' => [],
-	'b'      => [],
-	'em'     => [],
-	'i'      => [],
-	'br'     => [],
 ];
 ?>
 
@@ -106,7 +93,8 @@ $allowed_html = [
 							<th scope="row"><?php echo esc_html( $row['row_label'] ); ?></th>
 							<?php foreach ( array_keys( $columns ) as $index ) : ?>
 								<?php if ( $is_text ) : ?>
-									<td><?php echo wp_kses( nl2br( trim( (string) ( $row[ 'text_' . ( $index + 1 ) ] ?? '' ) ), false ), $allowed_html ); ?></td>
+									<?php // Basic WYSIWYG: ACF has already added paragraphs, so old plain-text cells still break lines. ?>
+									<td><?php echo wp_kses_post( trim( (string) ( $row[ 'text_' . ( $index + 1 ) ] ?? '' ) ) ); ?></td>
 									<?php continue; ?>
 								<?php endif; ?>
 								<?php $status = $row[ 'value_' . ( $index + 1 ) ] ?? ''; ?>

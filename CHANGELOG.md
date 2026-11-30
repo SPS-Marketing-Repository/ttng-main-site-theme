@@ -8,13 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- Comparison Table: new **Table type** option. *Ticks* works as before; *Text* lets each cell hold its own text (links, bold, italics and line breaks allowed), for tables such as worked examples or cost worksheets. Text tables keep the same heading bars and row colours, align left and hide the tick legend. Empty cells stay blank.
+- Comparison Table: new **Table type** option. *Ticks* works as before; *Text* gives each cell a basic editor (links, bold, italics, lists and paragraphs), for tables such as worked examples or cost worksheets. Text tables keep the same heading bars and row colours, align left and hide the tick legend. Empty cells stay blank.
 - Comparison Table: optional **First column heading** above the row headings (e.g. "Type of booking").
 - Comparison Table: **Key** toggle to show or hide the Included / Extra cost legend on Ticks tables. On by default, so existing tables keep it.
 - Page Header: **Navy overlay** toggle that puts a 25% navy tint over the background image (or featured image), matching the overlay on the staging site's banners. Off by default.
 
 ### Changed
 - Comparison Table: the row field "Feature" is now labelled "Row heading". Existing content is unchanged.
+- Comparison Table: in the editor, each row now shows its Row heading full width with the column fields underneath (Ticks dropdowns four across, Text cells full width) instead of one cramped line.
 - Feature Boxes: text in blue boxes is now normal weight instead of semi-bold.
 - Feature Boxes: logos under a box's text are larger: each is 100px tall (80px at 768px and under), and small logos now scale up instead of keeping their uploaded size.
 - Feature Boxes: the footer image beside the closing text is now 200px wide (was 90px).

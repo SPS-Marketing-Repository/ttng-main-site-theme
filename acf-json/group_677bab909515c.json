@@ -3282,7 +3282,7 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "layout": "table",
+                            "layout": "block",
                             "min": 0,
                             "max": 0,
                             "button_label": "Add Row",
@@ -3301,7 +3301,7 @@
                                     "required": 0,
                                     "conditional_logic": 0,
                                     "wrapper": {
-                                        "width": "40",
+                                        "width": "100",
                                         "class": "",
                                         "id": ""
                                     },
@@ -3322,7 +3322,7 @@
                                     "required": 0,
                                     "conditional_logic": [[{"field": "field_06ed05171a2ad", "operator": "!=", "value": "text"}]],
                                     "wrapper": {
-                                        "width": "15",
+                                        "width": "25",
                                         "class": "",
                                         "id": ""
                                     },
@@ -3354,7 +3354,7 @@
                                     "required": 0,
                                     "conditional_logic": [[{"field": "field_06ed05171a2ad", "operator": "!=", "value": "text"}]],
                                     "wrapper": {
-                                        "width": "15",
+                                        "width": "25",
                                         "class": "",
                                         "id": ""
                                     },
@@ -3386,7 +3386,7 @@
                                     "required": 0,
                                     "conditional_logic": [[{"field": "field_06ed05171a2ad", "operator": "!=", "value": "text"}]],
                                     "wrapper": {
-                                        "width": "15",
+                                        "width": "25",
                                         "class": "",
                                         "id": ""
                                     },
@@ -3418,7 +3418,7 @@
                                     "required": 0,
                                     "conditional_logic": [[{"field": "field_06ed05171a2ad", "operator": "!=", "value": "text"}]],
                                     "wrapper": {
-                                        "width": "15",
+                                        "width": "25",
                                         "class": "",
                                         "id": ""
                                     },
@@ -3445,20 +3445,20 @@
                                     "label": "Column 1",
                                     "name": "text_1",
                                     "aria-label": "",
-                                    "type": "textarea",
+                                    "type": "wysiwyg",
                                     "instructions": "",
                                     "required": 0,
                                     "conditional_logic": [[{"field": "field_06ed05171a2ad", "operator": "==", "value": "text"}]],
                                     "wrapper": {
-                                        "width": "15",
+                                        "width": "100",
                                         "class": "",
                                         "id": ""
                                     },
                                     "default_value": "",
-                                    "maxlength": "",
-                                    "rows": 2,
-                                    "placeholder": "",
-                                    "new_lines": "",
+                                    "tabs": "all",
+                                    "toolbar": "basic",
+                                    "media_upload": 0,
+                                    "delay": 0,
                                     "parent_repeater": "field_b40555cfae1ed"
                                 },
                                 {
@@ -3466,20 +3466,20 @@
                                     "label": "Column 2",
                                     "name": "text_2",
                                     "aria-label": "",
-                                    "type": "textarea",
+                                    "type": "wysiwyg",
                                     "instructions": "",
                                     "required": 0,
                                     "conditional_logic": [[{"field": "field_06ed05171a2ad", "operator": "==", "value": "text"}]],
                                     "wrapper": {
-                                        "width": "15",
+                                        "width": "100",
                                         "class": "",
                                         "id": ""
                                     },
                                     "default_value": "",
-                                    "maxlength": "",
-                                    "rows": 2,
-                                    "placeholder": "",
-                                    "new_lines": "",
+                                    "tabs": "all",
+                                    "toolbar": "basic",
+                                    "media_upload": 0,
+                                    "delay": 0,
                                     "parent_repeater": "field_b40555cfae1ed"
                                 },
                                 {
@@ -3487,20 +3487,20 @@
                                     "label": "Column 3",
                                     "name": "text_3",
                                     "aria-label": "",
-                                    "type": "textarea",
+                                    "type": "wysiwyg",
                                     "instructions": "",
                                     "required": 0,
                                     "conditional_logic": [[{"field": "field_06ed05171a2ad", "operator": "==", "value": "text"}]],
                                     "wrapper": {
-                                        "width": "15",
+                                        "width": "100",
                                         "class": "",
                                         "id": ""
                                     },
                                     "default_value": "",
-                                    "maxlength": "",
-                                    "rows": 2,
-                                    "placeholder": "",
-                                    "new_lines": "",
+                                    "tabs": "all",
+                                    "toolbar": "basic",
+                                    "media_upload": 0,
+                                    "delay": 0,
                                     "parent_repeater": "field_b40555cfae1ed"
                                 },
                                 {
@@ -3508,20 +3508,20 @@
                                     "label": "Column 4",
                                     "name": "text_4",
                                     "aria-label": "",
-                                    "type": "textarea",
+                                    "type": "wysiwyg",
                                     "instructions": "",
                                     "required": 0,
                                     "conditional_logic": [[{"field": "field_06ed05171a2ad", "operator": "==", "value": "text"}]],
                                     "wrapper": {
-                                        "width": "15",
+                                        "width": "100",
                                         "class": "",
                                         "id": ""
                                     },
                                     "default_value": "",
-                                    "maxlength": "",
-                                    "rows": 2,
-                                    "placeholder": "",
-                                    "new_lines": "",
+                                    "tabs": "all",
+                                    "toolbar": "basic",
+                                    "media_upload": 0,
+                                    "delay": 0,
                                     "parent_repeater": "field_b40555cfae1ed"
                                 }
                             ]
@@ -11234,5 +11234,5 @@
             "json"
         ]
     },
-    "modified": 1796032792
+    "modified": 1796033553
 }

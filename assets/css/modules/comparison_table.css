@@ -176,6 +176,12 @@
 
 .comparison-table--text .comparison-table__table tbody th { vertical-align: top; }
 
+/* Cells are a basic WYSIWYG: tight paragraph and list spacing, none after the last */
+.comparison-table--text .comparison-table__table tbody td :is(p, ul, ol) { margin: 0 0 8px; }
+.comparison-table--text .comparison-table__table tbody td :is(p, ul, ol):last-child { margin-bottom: 0; }
+.comparison-table--text .comparison-table__table tbody td :is(ul, ol) { padding-left: 20px; }
+.comparison-table--text .comparison-table__table tbody td li + li { margin-top: 4px; }
+
 .comparison-table--text .comparison-table__table tbody td a {
   font-weight: var(--fw-semi);
   color: var(--blue-dark);
