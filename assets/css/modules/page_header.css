@@ -3,8 +3,9 @@
  *
  * Styles for template-parts/modules/page_header.php
  * Uses the module's background image, else the page's featured image, as a
- * full-width background with a 25% navy wash; falls back to the navy brand
- * underlay when there's no image. Size and position come from the template.
+ * full-width background, with an optional 25% navy wash (Navy overlay toggle,
+ * .has-image-overlay); falls back to the navy brand underlay when there's no
+ * image. Size and position come from the template.
 **/
 
 .module--page-header {
@@ -18,7 +19,9 @@
 
 .module--page-header.has-image { background: var(--navy) var(--page-header-image) var(--page-header-position, center) / var(--page-header-size, cover) no-repeat; }
 
-.module--page-header.has-image::before {
+/* Navy overlay toggle: matches the staging Elementor background overlay
+   (primary #1B2D70 at 25%) */
+.module--page-header.has-image-overlay::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -69,11 +72,11 @@
 
 /* Gradient-bg watermark doesn't apply here */
 .module--page-header.section-bg--gradient::before { background-image: none; }
-.module--page-header.has-image.section-bg--gradient::before { background: var(--navy); opacity: .25; }
+.module--page-header.has-image-overlay.section-bg--gradient::before { background: var(--navy); opacity: .25; }
 
-/* Watermark off: no brand underlay, but a photo keeps its navy wash */
+/* Watermark off: no brand underlay, but a photo keeps its navy wash if it's turned on */
 .module--page-header.no-watermark:not(.has-image) { background-image: none; }
-.module--page-header.has-image.no-watermark::before { display: block; }
+.module--page-header.has-image-overlay.no-watermark::before { display: block; }
 
 .module--page-header .container { position: relative; z-index: 2; width: 100%; }
 

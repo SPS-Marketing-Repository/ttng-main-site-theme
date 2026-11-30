@@ -666,7 +666,7 @@
                             "name": "header_background_image",
                             "aria-label": "",
                             "type": "image",
-                            "instructions": "Optional. Leave blank to use the page's featured image. A navy tint is added over it.",
+                            "instructions": "Optional. Leave blank to use the page's featured image. Turn on Navy overlay below to tint it.",
                             "required": 0,
                             "conditional_logic": 0,
                             "wrapper": {
@@ -754,6 +754,27 @@
                             "save_options": 0,
                             "allow_custom": 0,
                             "search_placeholder": ""
+                        },
+                        {
+                            "key": "field_4c9e71b2d5a08",
+                            "label": "Navy overlay",
+                            "name": "header_image_overlay",
+                            "aria-label": "",
+                            "type": "true_false",
+                            "instructions": "Adds a 25% navy tint over the background image (or featured image). Has no effect without an image.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "message": "",
+                            "default_value": 0,
+                            "ui": 1,
+                            "ui_on_text": "",
+                            "ui_off_text": "",
+                            "style": ""
                         }
                     ],
                     "min": "",
@@ -11213,5 +11234,5 @@
             "json"
         ]
     },
-    "modified": 1796032628
+    "modified": 1796032792
 }

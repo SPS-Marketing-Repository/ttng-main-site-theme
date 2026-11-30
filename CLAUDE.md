@@ -31,7 +31,7 @@ The dispatcher is `template-parts/modules/page-builder.php`, called through `ttn
 | Layout | Purpose |
 |---|---|
 | `home_banner` | Left: label / **H1** / content / buttons. Right: fading image slider (gallery). Dark navy (default) or White, which gives the transparent header a navy background (`header.css`). Once per page. |
-| `page_header` | Inner page hero: optional logo, label, **H1** (falls back to page title), subheading, buttons, background image with size/position (falls back to featured image). Once per page. |
+| `page_header` | Inner page hero: optional logo, label, **H1** (falls back to page title), subheading, buttons, background image with size/position (falls back to featured image), optional 25% navy overlay (`header_image_overlay`, off by default). Once per page. |
 | `jump_nav` | Links to `#section-id` anchors or other pages |
 | `tabs` | Intro + tabbed panels with optional image (`.ttng-tabs`, stacked without JS). `tabs_layout`: top (pills) or side (coloured tabs joined to a white card, plus `header_link`). Watermark toggle (`show_watermark`) on both |
 | `timeline` | Intro + timeline or numbered steps (`timeline_style`) |

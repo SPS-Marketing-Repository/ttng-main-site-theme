@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Comparison Table: new **Table type** option. *Ticks* works as before; *Text* lets each cell hold its own text (links, bold, italics and line breaks allowed), for tables such as worked examples or cost worksheets. Text tables keep the same heading bars and row colours, align left and hide the tick legend. Empty cells stay blank.
 - Comparison Table: optional **First column heading** above the row headings (e.g. "Type of booking").
 - Comparison Table: **Key** toggle to show or hide the Included / Extra cost legend on Ticks tables. On by default, so existing tables keep it.
+- Page Header: **Navy overlay** toggle that puts a 25% navy tint over the background image (or featured image), matching the overlay on the staging site's banners. Off by default.
 
 ### Changed
 - Comparison Table: the row field "Feature" is now labelled "Row heading". Existing content is unchanged.
@@ -19,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Feature Boxes: the footer image beside the closing text is now 200px wide (was 90px).
 - Timeline (story style): text on every second item is now normal weight instead of bold. It stays white.
 - Full Width Content: the Image block's "Navy panel" toggle is now labelled "Image panel", and its help text says the panel is navy on a White background and white on a dark one. Existing content is unchanged.
+- Page Header: photo headers no longer get the navy tint automatically. Turn on **Navy overlay** on each header that should keep it.
 
 ### Fixed
 - Full Width Content: paragraphs in a Content block now have a gap between them, the same as other text areas.

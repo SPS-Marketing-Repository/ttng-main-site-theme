@@ -5,7 +5,8 @@
  * Inner page hero: optional logo, label, H1 and subheading, plus buttons.
  * Background = header_background_image, else the page's featured image (staging
  * style), else the navy underlay. header_background_size / _position apply to
- * whichever image is used.
+ * whichever image is used. header_image_overlay (off by default) adds a 25%
+ * navy wash over the image.
  * Image (header_logo) sits in a white rounded panel to the right of the
  * text, like the staging TTA page; header_logo_link makes it a link.
  * The title is the page H1 (falls back to the page title), so use this
@@ -26,7 +27,7 @@ $title   = $title ? $title : get_the_title( get_queried_object_id() ); // Querie
 ?>
 
 <?php
-// Staging-style photo header with a navy wash: the module's own image, else the page's featured image.
+// Staging-style photo header: the module's own image, else the page's featured image.
 $background_id = get_sub_field( 'header_background_image' );
 $header_image  = $background_id ? wp_get_attachment_image_url( $background_id, 'full' ) : '';
 
@@ -34,8 +35,9 @@ if ( ! $header_image && has_post_thumbnail( get_queried_object_id() ) ) {
 	$header_image = get_the_post_thumbnail_url( get_queried_object_id(), 'full' );
 }
 
-$header_style = '';
-$header_zoom  = false;
+$header_style   = '';
+$header_zoom    = false;
+$header_overlay = $header_image && get_sub_field( 'header_image_overlay' ); // 25% navy wash over the photo (staging background overlay). Off by default.
 
 if ( $header_image ) {
 	$size     = get_sub_field( 'header_background_size' );
@@ -60,7 +62,7 @@ if ( $header_image ) {
 // A photo always takes white text, whichever background is chosen for pages without one.
 $header_is_light = 'white' === get_sub_field( 'section_background' ) && ! $header_image;
 ?>
-<section<?php echo ttng_module_attrs( 'page-header', 'gradient', trim( ( $header_image ? 'has-image' : '' ) . ( $header_zoom ? ' has-image-zoom' : '' ) . ( $logo ? ' has-media' : '' ) . ( $header_is_light ? '' : ' is-dark' ) ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in helper. ?><?php echo $header_style; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above. ?>>
+<section<?php echo ttng_module_attrs( 'page-header', 'gradient', trim( ( $header_image ? 'has-image' : '' ) . ( $header_zoom ? ' has-image-zoom' : '' ) . ( $header_overlay ? ' has-image-overlay' : '' ) . ( $logo ? ' has-media' : '' ) . ( $header_is_light ? '' : ' is-dark' ) ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in helper. ?><?php echo $header_style; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above. ?>>
 	<div class="container">
 		<div class="row align-items-center">
 			<div class="<?php echo $logo ? 'col-lg-6 page-header__text' : 'col-lg-10 col-xl-8'; ?>">
