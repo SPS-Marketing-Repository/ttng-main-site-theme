@@ -1050,11 +1050,11 @@
                                         },
                                         {
                                             "key": "field_bdcea92ffbd10",
-                                            "label": "Navy panel",
+                                            "label": "Image panel",
                                             "name": "image_panel",
                                             "aria-label": "",
                                             "type": "true_false",
-                                            "instructions": "Shows the image (e.g. the Vision logo) on a rounded navy panel.",
+                                            "instructions": "Shows the image (e.g. a logo) on a rounded panel. The panel is navy on a White background and white on a dark background.",
                                             "required": 0,
                                             "conditional_logic": 0,
                                             "wrapper": {
@@ -11213,5 +11213,5 @@
             "json"
         ]
     },
-    "modified": 1795604837
+    "modified": 1796032628
 }
